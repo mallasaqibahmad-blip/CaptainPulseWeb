@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CaptainPulse — Drive Smarter, Catch Your Best Rapido, Ola &amp; Uber Rides</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <!-- Sticky Light Navbar -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="#top" class="brand">
+                <svg class="brand-icon" viewBox="0 0 108 108" width="40" height="40" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#10B981" />
+                            <stop offset="100%" stop-color="#0EA5E9" />
+                        </linearGradient>
+                    </defs>
+                    <rect x="4" y="4" width="100" height="100" rx="28" fill="#0F172A" />
+                    <circle cx="54" cy="54" r="36" fill="none" stroke="url(#brandGrad)" stroke-width="4.5" />
+                    <path fill="url(#brandGrad)" d="M54,25 C40.5,25 30,35.5 30,49 C30,65 54,84 54,84 C54,84 78,65 78,49 C78,35.5 67.5,25 54,25 Z" />
+                    <circle cx="54" cy="49" r="14" fill="#0F172A" />
+                    <path fill="#FACC15" d="M56,37 L44,52 L53,52 L50,65 L64,48 L55,48 Z" />
+                </svg>
+                <div class="brand-text">
+                    <span class="brand-name">CaptainPulse</span>
+                    <span class="brand-badge">FREE FOREVER</span>
+                </div>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#benefits">Why CaptainPulse</a>
+                <a href="#install">Download &amp; Setup</a>
+                <a href="#how-to-use">How to Use</a>
+                <a href="#demo">Live Demo</a>
+                <a href="#support">Support Dev</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+
+            <div class="nav-right">
+                <a href="downloads/CaptainPulse-1.1.apk" download="CaptainPulse-1.1.apk" class="btn btn-primary btn-sm" data-download-btn>
+                    Download Free APK
+                </a>
+                <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#benefits">Why CaptainPulse</a>
+            <a href="#install">Download &amp; Setup</a>
+            <a href="#how-to-use">How to Use</a>
+            <a href="#demo">Live Demo</a>
+            <a href="#support">Support Dev</a>
+            <a href="#faq">FAQ</a>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- Bright Optimistic Hero -->
+        <section class="hero">
+            <div class="hero-glow hero-glow-1"></div>
+            <div class="hero-glow hero-glow-2"></div>
+
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <div class="eyebrow">
+                        <span class="pulse-dot"></span>
+                        Made for Rapido, Ola &amp; Uber Drivers • 100% Free
+                    </div>
+
+                    <h1>
+                        Drive Safer. <br />
+                        <span class="gradient-text">Catch Best-Fare Rides</span> Automatically.
+                    </h1>
+
+                    <p class="hero-lead">
+                        Focus on the road while <strong>CaptainPulse</strong> watches incoming ride requests across <strong>Rapido, Ola, and Uber</strong>.
+                        Set your preferred distance and fare rules once—when 2–3 rides appear together, it picks the highest-fare matching ride instantly and saves every trip's pickup, drop, and fare.
+                    </p>
+
+                    <div class="hero-cta-row">
+                        <a href="downloads/CaptainPulse-1.1.apk" download="CaptainPulse-1.1.apk" class="btn btn-primary btn-lg" data-download-btn>
+                            <span>⬇ Download CaptainPulse APK</span>
+                            <small>v1.2 • 166 KB • Free</small>
+                        </a>
+                        <a href="#how-to-use" class="btn btn-outline btn-lg">
+                            See How It Works
+                        </a>
+                    </div>
+
+                    <div class="trust-chips">
+                        <div class="trust-chip">⚡ 0ms Instant Tap</div>
+                        <div class="trust-chip">🔒 100% Offline Privacy</div>
+                        <div class="trust-chip">📍 Saves Pickup, Drop &amp; ₹ Fare</div>
+                    </div>
+
+                    <div id="downloadToast" class="download-toast" role="status" aria-live="polite"></div>
+                </div>
+
+                <!-- Interactive Phone Preview -->
+                <div class="phone-stage">
+                    <div class="phone-frame">
+                        <div class="phone-notch"></div>
+                        <div class="phone-topbar">
+                            <div class="phone-app-id">
+                                <span class="mini-orb"></span>
+                                <div>
+                                    <strong>CaptainPulse</strong>
+                                    <small>Instant Co-Pilot</small>
+                                </div>
+                            </div>
+                            <span class="live-pill">ACTIVE</span>
+                        </div>
+
+                        <!-- Interactive Mockup Tabs -->
+                        <div class="mock-tab-content" id="mockTabHome">
+                            <div class="app-card highlight-card">
+                                <div class="app-card-row">
+                                    <div>
+                                        <div class="app-card-title">Instant Auto-Accept</div>
+                                        <div class="app-card-sub">0 ms response • Ready for rides</div>
+                                    </div>
+                                    <div class="toggle-on"><span></span></div>
+                                </div>
+                                <div class="kpi-pair">
+                                    <div class="kpi-box kpi-green">
+                                        <strong>24</strong>
+                                        <span>Accepted</span>
+                                    </div>
+                                    <div class="kpi-box kpi-gold">
+                                        <strong>9</strong>
+                                        <span>Filtered</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="app-card">
+                                <div class="app-card-title">Price &amp; Distance Rules</div>
+                                <div class="km-display">
+                                    <span>₹100-150</span>
+                                    <small>• Pickup 0-3 km</small>
+                                </div>
+                                <div class="km-chips">
+                                    <span>0-50</span>
+                                    <span>0-100</span>
+                                    <span class="active">100-150</span>
+                                    <span>0-∞</span>
+                                </div>
+                            </div>
+
+                            <div class="app-card">
+                                <div class="app-card-row">
+                                    <span class="tag-rapido">Rapido • ACCEPTED</span>
+                                    <span class="fare-text">₹210 • 6.8 km</span>
+                                </div>
+                                <div class="route-preview">
+                                    <div><span class="dot-green"></span> Koramangala 4th Block</div>
+                                    <div><span class="dot-blue"></span> Whitefield Main Road</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mock-tab-content hidden" id="mockTabRides">
+                            <div class="app-card">
+                                <div class="app-card-row">
+                                    <span class="tag-rapido">Rapido • ACCEPTED</span>
+                                    <span class="fare-text">₹210 • 6.8 km</span>
+                                </div>
+                                <div class="route-preview">
+                                    <div><span class="dot-green"></span> Koramangala 4th Block</div>
+                                    <div><span class="dot-blue"></span> Whitefield Main Road</div>
+                                </div>
+                            </div>
+                            <div class="app-card">
+                                <div class="app-card-row">
+                                    <span class="tag-uber">Uber • BEST OF 3</span>
+                                    <span class="fare-text">₹245 • 6.4 km</span>
+                                </div>
+                                <div class="route-preview">
+                                    <div><span class="dot-green"></span> Indiranagar 100ft Rd</div>
+                                    <div><span class="dot-blue"></span> Whitefield Main Rd</div>
+                                </div>
+                            </div>
+                            <div class="app-card">
+                                <div class="app-card-row">
+                                    <span class="tag-ola">Ola • ACCEPTED</span>
+                                    <span class="fare-text">₹165 • 5.1 km</span>
+                                </div>
+                                <div class="route-preview">
+                                    <div><span class="dot-green"></span> Koramangala 4th Block</div>
+                                    <div><span class="dot-blue"></span> Bellandur EcoSpace</div>
+                                </div>
+                            </div>
+                            <div class="app-card">
+                                <div class="app-card-row">
+                                    <span class="tag-skip">Rapido • SKIPPED</span>
+                                    <span class="fare-text">₹42 • 1.4 km</span>
+                                </div>
+                                <div class="route-preview">
+                                    <div><span class="dot-green"></span> HSR Sector 2</div>
+                                    <div><span class="dot-blue"></span> Agara Junction</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mock-tab-content hidden" id="mockTabRules">
+                            <div class="app-card">
+                                <div class="app-card-title">Smart Filters</div>
+                                <div class="rule-row"><span>Rapido Captain</span><strong>ON</strong></div>
+                                <div class="rule-row"><span>Ola Driver</span><strong>ON</strong></div>
+                                <div class="rule-row"><span>Uber Driver</span><strong>ON</strong></div>
+                                <div class="rule-row"><span>Multi-Ride Picker</span><strong>Best Fare</strong></div>
+                                <div class="rule-row"><span>Max Pickup Limit</span><strong>2.0 km</strong></div>
+                                <div class="rule-row"><span>Accept Speed</span><strong>0 ms Instant</strong></div>
+                            </div>
+                        </div>
+
+                        <div class="phone-bottom-nav">
+                            <button type="button" class="pnav-btn active" data-mock-tab="Home">Home</button>
+                            <button type="button" class="pnav-btn" data-mock-tab="Rides">Saved Rides</button>
+                            <button type="button" class="pnav-btn" data-mock-tab="Rules">Settings</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Positive Outcomes Strip -->
+        <section class="metrics-strip">
+            <div class="container metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-val">0 ms</div>
+                    <div class="metric-label">Instant popup tap with zero delay</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-val">₹0</div>
+                    <div class="metric-label">No subscriptions, coins, or logins</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-val">100%</div>
+                    <div class="metric-label">Offline &amp; private on your device</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-val">All-in-1</div>
+                    <div class="metric-label">Saves pickup, drop, fare &amp; distance</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Before vs After -->
+        <section id="benefits" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-kicker">Your Daily Shift, Upgraded</span>
+                    <h2>Less Screen Stress. More Profitable Trips.</h2>
+                    <p>Designed around real driving conditions—so you never have to gamble in traffic just to read ride distances.</p>
+                </div>
+
+                <div class="compare-grid">
+                    <div class="compare-card before">
+                        <div class="compare-head">Before CaptainPulse</div>
+                        <ul>
+                            <li>Rushing to read tiny km numbers while riding in traffic</li>
+                            <li>Good long-distance rides getting grabbed in under a second</li>
+                            <li>Accidentally accepting short, low-margin trips</li>
+                            <li>Forgetting pickup/drop locations and fare history later</li>
+                        </ul>
+                    </div>
+
+                    <div class="compare-card after">
+                        <div class="compare-head">With CaptainPulse ✨</div>
+                        <ul>
+                            <li>Eyes stay safely on the road while your filter works for you</li>
+                            <li><strong>0ms instant accept</strong> catches long rides the moment they appear</li>
+                            <li>Short rides below your km goal are skipped automatically</li>
+                            <li>Every ride's <strong>pickup, drop, price &amp; distance</strong> is saved cleanly</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="features-grid">
+                    <article class="feat-card">
+                        <div class="feat-icon">⚡</div>
+                        <h3>Zero-Delay Reaction</h3>
+                        <p>Fires immediately on window popups with zero artificial countdown, giving you the fastest possible response.</p>
+                    </article>
+
+                    <article class="feat-card">
+                        <div class="feat-icon">🎯</div>
+                        <h3>Price (₹0–∞) &amp; 0–3 km Rules</h3>
+                        <p>Set exact fare ranges like <code>0-50</code>, <code>0-100</code>, <code>100-150</code>, or <code>0-∞</code>, plus strict <code>0-3 km</code> pickup &amp; trip limits so <code>3.5+ km</code> never slips through.</p>
+                    </article>
+
+                    <article class="feat-card">
+                        <div class="feat-icon">🔊</div>
+                        <h3>Voice Alert, Floating Pill &amp; Trip Log</h3>
+                        <p>Hear spoken confirmation on accept, pause/resume from a floating pill, track today's <code>₹</code> &amp; <code>₹/km</code>, and save Pickup, Drop, and Fare.</p>
+                    </article>
+
+                    <article class="feat-card">
+                        <div class="feat-icon">🔐</div>
+                        <h3>Zero Data Leaves Phone</h3>
+                        <p>CaptainPulse does not even include the Android <code>INTERNET</code> permission—your ride data stays 100% yours.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Download & Install Guide -->
+        <section id="install" class="section section-tinted">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-kicker">Quick Start</span>
+                    <h2>Download &amp; Install in 3 Easy Steps</h2>
+                    <p>Lightweight 166 KB APK—installs in seconds with no sign-up required.</p>
+                </div>
+
+                <div class="steps-row">
+                    <div class="step-box">
+                        <div class="step-circle">1</div>
+                        <h3>Download APK</h3>
+                        <p>Tap below to save <code>CaptainPulse-1.1.apk</code> directly to your phone's Downloads folder.</p>
+                        <a href="downloads/CaptainPulse-1.1.apk" download="CaptainPulse-1.1.apk" class="btn btn-primary btn-sm" data-download-btn>
+                            Download APK Now
+                        </a>
+                    </div>
+
+                    <div class="step-box">
+                        <div class="step-circle">2</div>
+                        <h3>Install on Android</h3>
+                        <p>Open the downloaded file. If prompted, choose <strong>Settings → Allow from this source</strong>, then tap <strong>Install</strong>.</p>
+                    </div>
+
+                    <div class="step-box">
+                        <div class="step-circle">3</div>
+                        <h3>Allow Restricted Settings</h3>
+                        <p>On Android 13+, open <strong>App Info → 3-dot menu (top-right) → Allow restricted settings</strong> so the Accessibility switch unlocks smoothly.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How to Use -->
+        <section id="how-to-use" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-kicker">Step-by-Step Guide</span>
+                    <h2>How to Use CaptainPulse</h2>
+                    <p>Configure once and ride worry-free every day.</p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-card">
+                        <div class="timeline-step">Step 1</div>
+                        <div>
+                            <h3>Set Your Price (0–∞) &amp; Distance Rules</h3>
+                            <p>On the <strong>Home</strong> tab, set your <strong>Min–Max Price</strong> (like <code>100-150</code>, <code>0-100</code>, or <code>0-∞</code>) and strict <strong>Pickup / Trip Distance</strong> (like <code>0-3 km</code>), tap <strong>Apply Price &amp; Distance Rules</strong>, and toggle <strong>Rapido Captain</strong>, <strong>Ola Driver</strong>, and <strong>Uber Driver</strong> ON.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-card">
+                        <div class="timeline-step">Step 2</div>
+                        <div>
+                            <h3>Enable Accessibility &amp; Battery Unrestricted</h3>
+                            <p>Tap <strong>Open Accessibility</strong>, switch ON <strong>CaptainPulse Instant Accept</strong>, and tap <strong>Battery Unrestricted</strong> in Settings so Android keeps the assistant active all shift.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-card">
+                        <div class="timeline-step">Step 3</div>
+                        <div>
+                            <h3>Turn ON Instant Auto-Accept &amp; Go Online</h3>
+                            <p>Flip the <strong>Instant Auto-Accept</strong> switch ON until the pill reads <code>ACTIVE</code>. Open Rapido Captain, Ola Driver, or Uber Driver and go online—matching rides are accepted immediately, and if 2–3 rides appear together, the highest-fare qualifying ride is picked first.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-card">
+                        <div class="timeline-step">Step 4</div>
+                        <div>
+                            <h3>Review Your Saved Rides Anytime</h3>
+                            <p>Open the <strong>Saved Rides</strong> tab to view or copy every captured ride's <strong>Pickup Place</strong>, <strong>Drop Place</strong>, <strong>Fare (₹)</strong>, and <strong>Distance</strong>—tap any card to inspect full details.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Live Rule Simulator -->
+        <section id="demo" class="section section-tinted">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-kicker">Try It Live</span>
+                    <h2>Interactive Distance Filter Demo</h2>
+                    <p>Test how CaptainPulse reads a ride popup and decides in real time.</p>
+                </div>
+
+                <div class="demo-panel">
+                    <div class="demo-inputs">
+                        <div class="input-pair">
+                            <div>
+                                <label for="simMinKm">Min Trip Distance (km)</label>
+                                <input id="simMinKm" type="number" step="0.5" min="0" value="0" />
+                            </div>
+                            <div>
+                                <label for="simMaxPickup">Max Pickup (0 - X km, 0 = ∞)</label>
+                                <input id="simMaxPickup" type="number" step="0.5" min="0" value="3.0" />
+                            </div>
+                        </div>
+
+                        <div class="input-pair">
+                            <div>
+                                <label for="simMinPrice">Min Price (₹)</label>
+                                <input id="simMinPrice" type="number" step="10" min="0" value="100" />
+                            </div>
+                            <div>
+                                <label for="simMaxPrice">Max Price (0 = ∞)</label>
+                                <input id="simMaxPrice" type="number" step="10" min="0" value="150" />
+                            </div>
+                        </div>
+
+                        <label for="simPopupText">Sample Ride Offer Card Text</label>
+                        <textarea id="simPopupText" rows="5">New Ride Request
+Pickup: Indiranagar 100ft Road
+2.2 km away
+Drop: Whitefield ITPL Gate
+5.4 km
+₹135
+Accept Ride</textarea>
+
+                        <div class="demo-actions">
+                            <button type="button" class="btn btn-outline btn-sm" id="presetLong">Within Rule (Accept)</button>
+                            <button type="button" class="btn btn-outline btn-sm" id="presetShort">3.5 km Pickup (Skip)</button>
+                            <button type="button" class="btn btn-outline btn-sm" id="presetUber">Uber Trip Radar</button>
+                            <button type="button" class="btn btn-primary btn-sm" id="runSimBtn">Check Decision</button>
+                        </div>
+                    </div>
+
+                    <div class="demo-result" id="simOutput">
+                        <div class="result-pill pass">INSTANT ACCEPT (0ms)</div>
+                        <div class="result-grid">
+                            <div><span>Decision Reason</span><strong>Trip 5.40 km &gt;= 0.0 km | Fare ₹135</strong></div>
+                            <div><span>Saved Fare</span><strong>₹135</strong></div>
+                            <div><span>Saved Pickup</span><strong>Indiranagar 100ft Road</strong></div>
+                            <div><span>Saved Drop</span><strong>Whitefield ITPL Gate</strong></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Support Developer -->
+        <section id="support" class="section">
+            <div class="container">
+                <div class="donate-grid">
+                    <div>
+                        <span class="section-kicker">Optional Contribution</span>
+                        <h2>Support the Developer ❤️</h2>
+                        <p>CaptainPulse is 100% free with zero ads or subscriptions. If it helps you catch higher-fare Rapido, Ola, and Uber rides, feel free to send an optional tip to support ongoing updates.</p>
+
+                        <div class="donate-upi-box">
+                            <span>Payee: <strong>Saqib Jan</strong> • UPI ID: <code id="donateUpiText">paytm.s4qa7s7@pty</code></span>
+                            <button type="button" class="btn btn-outline btn-sm" id="copyUpiBtn">Copy UPI ID</button>
+                        </div>
+
+                        <div class="donate-tips">
+                            <a href="upi://pay?pa=paytm.s4qa7s7@pty&pn=Saqib%20Jan&am=21&cu=INR&tn=CaptainPulse%20Support" class="btn btn-outline btn-sm">Tip ₹21</a>
+                            <a href="upi://pay?pa=paytm.s4qa7s7@pty&pn=Saqib%20Jan&am=51&cu=INR&tn=CaptainPulse%20Support" class="btn btn-outline btn-sm">Tip ₹51</a>
+                            <a href="upi://pay?pa=paytm.s4qa7s7@pty&pn=Saqib%20Jan&am=101&cu=INR&tn=CaptainPulse%20Support" class="btn btn-outline btn-sm">Tip ₹101</a>
+                            <a href="upi://pay?pa=paytm.s4qa7s7@pty&pn=Saqib%20Jan&cu=INR&tn=CaptainPulse%20Support" class="btn btn-primary btn-sm">Donate via UPI App</a>
+                        </div>
+                        <small id="copyUpiToast" style="color:#059669;font-weight:600;"></small>
+                    </div>
+
+                    <div class="donate-qr-card">
+                        <img src="assets/qr_donate.jpg" alt="Paytm UPI QR Code for Saqib Jan (paytm.s4qa7s7@pty)" />
+                        <small>Scan with Paytm, PhonePe, or GPay</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-kicker">Questions &amp; Answers</span>
+                    <h2>Everything You Need to Know</h2>
+                </div>
+
+                <div class="faq-wrap">
+                    <details class="faq-card" open>
+                        <summary>Is CaptainPulse safe and private?</summary>
+                        <p>Yes. CaptainPulse does not request the <code>INTERNET</code> permission, so Android prevents it from sending any data off your phone. It only reads screen popups from your selected Rapido/Ola/Uber packages while Instant Auto-Accept is ON, and saves everything locally.</p>
+                    </details>
+
+                    <details class="faq-card">
+                        <summary>Is it completely free?</summary>
+                        <p>Yes—100% free with no account login, no ride limits, and no monthly plans. Drivers who find it helpful can optionally support developer <strong>Saqib Jan</strong> via UPI (<code>paytm.s4qa7s7@pty</code>) inside the app.</p>
+                    </details>
+
+                    <details class="faq-card">
+                        <summary>What if a ride popup doesn't auto-accept on my phone version?</summary>
+                        <p>Open the <strong>Settings</strong> tab in CaptainPulse, tap <strong>Detect / Pick Installed Driver Apps</strong> to confirm your Rapido/Ola/Uber package name is included, and enable <strong>Screen Inspector Debug Log</strong> to view the exact button label used on your phone.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Upbeat CTA Banner -->
+        <section class="cta-banner">
+            <div class="container cta-inner">
+                <div>
+                    <h2>Ready for Smoother, Smarter Shifts?</h2>
+                    <p>Download CaptainPulse free today—set your minimum km in 30 seconds and never miss a great ride again.</p>
+                </div>
+                <a href="downloads/CaptainPulse-1.1.apk" download="CaptainPulse-1.1.apk" class="btn btn-dark btn-lg" data-download-btn>
+                    ⬇ Download CaptainPulse APK
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-row">
+            <div>
+                <strong>CaptainPulse v1.2</strong> • Free Ride Filter &amp; Auto-Accept Assistant for Android
+                <p>Independent productivity utility. Please ride safely and comply with local traffic laws and platform terms.</p>
+            </div>
+            <a href="downloads/CaptainPulse-1.1.apk" download="CaptainPulse-1.1.apk" class="btn btn-primary btn-sm" data-download-btn>
+                Download APK
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
