@@ -3,7 +3,7 @@
     document.querySelectorAll("[data-download-btn]").forEach((btn) => {
         btn.addEventListener("click", () => {
             if (toast) {
-                toast.textContent = "Downloading CaptainPulse-1.1.apk (v1.5) — follow the 3 quick steps below to install.";
+                toast.textContent = "Downloading CaptainPulse-1.1.apk (v2.0) — follow the 3 quick steps below to install.";
             }
         });
     });
